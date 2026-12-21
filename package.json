@@ -59,7 +59,7 @@
     "jest": "^30.0.3",
     "jest-environment-jsdom": "^30.0.2",
     "prettier": "^3.0.0",
-    "rollup": "^4.0.2",
+    "rollup": "^5.0.2",
     "rollup-plugin-typescript2": "^0.37.0",
     "standard-version": "^9.5.0",
     "ts-jest": "^29.1.0",
